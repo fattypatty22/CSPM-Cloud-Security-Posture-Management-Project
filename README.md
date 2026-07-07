@@ -64,3 +64,7 @@ Screenshots/
 **Fatimah Mahdaim**
 
 EduQual Level 6 Diploma
+
+## License
+
+This repository is intended for educational purposes as part of the EduQual Level 6 Diploma project.
